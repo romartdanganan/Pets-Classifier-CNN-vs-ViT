@@ -12,8 +12,6 @@ checkpoints/
 *.pth
 *.ckpt
 
-# Experiment results (auto-generated)
-results/experiments.csv
 
 # Python cache
 __pycache__/
