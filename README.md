@@ -114,7 +114,7 @@ python evaluate.py --model vit --checkpoint checkpoints/vit_patch4_best.pth --im
 
 ## Results Summary
 
-All experiments were run at **64×64** resolution, **20 epochs**, batch size **32**, using the **Adam** optimizer (lr=0.001).
+All experiments were run at **64×64** resolution, **20 epochs**, batch size **32**, using the **Adam** optimiser (lr=0.001).
 
 ### Part 1: CNN Ablation Results
 
