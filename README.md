@@ -1,12 +1,17 @@
-# Pets-Classifier-CNN-vs-ViT
+# Pets classifier: CNN vs Vision Transformer
 
+Two kinds of image model, built from scratch in PyTorch and trained to sort pet photos into four groups: long-haired cats, short-haired cats, long-haired dogs and short-haired dogs.
 
-# AIML331 Assignment 3 — CNN vs Vision Transformer for Image Classification
+**The CNN won, 68.6% to 47.1%.** Vision Transformers usually need far more photos than this to do well. The transformer was also about 12 times smaller.
 
-**Course:** AIML331: Computer Vision  
-**Dataset:** Oxford-IIIT Pets (4-class wrapper)  
-**Framework:** PyTorch  
-**Task:** Fine-grained pet breed classification — Long-haired cat, Short-haired cat, Long-haired dog, Short-haired dog
+| | Best CNN | Best Vision Transformer |
+| :-- | --: | --: |
+| Test accuracy | **68.58%** | 47.07% |
+| Size (parameters) | 639K to 672K | **57K** |
+
+I ran 17 experiments, changing one thing at a time, to see what mattered. The biggest single gain was batch normalisation, which added about 12 points to the CNN.
+
+University coursework for AIML331 (Computer Vision), Victoria University of Wellington, using the [Oxford-IIIT Pets](https://www.robots.ox.ac.uk/~vgg/data/pets/) photos.
 
 ---
 
