@@ -11,6 +11,11 @@ Two kinds of image model, built from scratch in PyTorch and trained to sort pet 
 
 I ran 17 experiments, changing one thing at a time, to see what mattered. The biggest single gain was batch normalisation, which added about 12 points to the CNN.
 
+**Reading these scores**
+
+- Always answering "long-haired dog", the most common group, would score 39.0% on the 716 test photos. The CNN is well above that. The transformer is only about 8 points above it.
+- Each experiment ran once, so a gap of a point or two could be luck. The effect of batch normalisation is much bigger than that.
+
 University coursework for AIML331 (Computer Vision), Victoria University of Wellington, using the [Oxford-IIIT Pets](https://www.robots.ox.ac.uk/~vgg/data/pets/) photos.
 
 ---
@@ -106,8 +111,8 @@ python experiments.py --img_size 64 --epochs 20 --part cnn
 python experiments.py --img_size 64 --epochs 20 --part vit
 
 # Evaluate a single trained model
-python evaluate.py --model cnn --checkpoint checkpoints/cnn_gelu_best.pth --img_size 64
-python evaluate.py --model vit --checkpoint checkpoints/vit_patch4_best.pth --img_size 64
+python evaluate.py --model cnn --checkpoint checkpoints/cnn_gelu_best.pth --img_size 64 --activation gelu
+python evaluate.py --model vit --checkpoint checkpoints/vit_patch4_best.pth --img_size 64 --patch_size 4
 ```
 
 ---
